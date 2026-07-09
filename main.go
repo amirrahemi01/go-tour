@@ -23,6 +23,21 @@ func split(sum int) (x, y int) {
 
 var i, j int = 1, 2 
 
+
+	// Const: consts can be variables, string or number. also cannot be used like :=
+	const (
+		Big = 1 << 100
+		Small = Big >> 99
+	)
+
+	func needInt(x int) int {
+		return x*10 + 1
+	}
+
+	func needFloat(x float64) float64 {
+		return x * 0.1
+	}
+
 func main() {
 	fmt.Println("Hello Bitch world", "DM")
 	fmt.Println("TIME IS NOW", time.Now())
@@ -66,4 +81,12 @@ func main() {
 	var ff float64 = math.Sqrt(float64(xx*xx + yy*yy))
 	var zz uint = uint(ff)
 	fmt.Println(xx, yy, zz)
+
+	// MIDNIGHT JUNE 9 ;k
+	whatIsThat := 42.2
+	fmt.Printf("Type of whatIsThat is %T\n", whatIsThat) 
+
+    fmt.Println(needInt(Small))
+	fmt.Println(needFloat(Small))
+	fmt.Println(needFloat(Big))
 }
